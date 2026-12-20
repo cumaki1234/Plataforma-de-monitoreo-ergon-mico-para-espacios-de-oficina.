@@ -1,1 +1,1 @@
-![Evaluador de postura](screenshots/Captura de pantalla 2026-01-09 002157.png)
+![Evaluador de postura](screenshots/Capturadepantalla2026-01-09002157.png)
