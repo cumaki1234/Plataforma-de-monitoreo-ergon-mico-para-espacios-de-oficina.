@@ -36,7 +36,7 @@ Plataforma web para el **monitoreo ergonómico en oficinas**, integrada con IoT 
 ![Dashboard](screenshots/Dashboard.png)
 
 ### Dashboard de métricas
-![Dashboard de métricas](screenshots/metricas.png)
+![Dashboard de métricas](screenshots/Metricas.png)
 
 ### Evaluación de postura
 ![Postura](screenshots/postura.png)
